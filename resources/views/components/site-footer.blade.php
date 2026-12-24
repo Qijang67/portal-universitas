@@ -33,13 +33,11 @@
             <p class="font-body text-body-md text-light-on-surface-variant">{{ $address }}</p>
             <p class="font-body text-body-md text-light-on-surface-variant">Email: {{ $email }} &bull; Telp: {{ $phone }}</p>
             <a
-                href="#"
-                aria-disabled="true"
-                title="Area admin belum tersedia pada tahap ini"
+                href="{{ route('login') }}"
                 class="min-h-[44px] inline-flex items-center gap-gutter-xs font-label text-label-md text-light-primary hover:underline focus-ring rounded pt-gutter-xs"
             >
                 <span class="material-symbols-outlined text-title-md" aria-hidden="true">admin_panel_settings</span>
-                <span>Masuk Area Admin (Segera)</span>
+                <span>Masuk Area Admin</span>
             </a>
         </div>
     </div>

@@ -56,26 +56,26 @@
 
         @if ($featuredEvent)
             @php
-                $featuredStatus = \App\Support\PortalSampleData::eventStatus($featuredEvent);
+                $featuredStatus = $featuredEvent->display_status;
             @endphp
             <x-card variant="elevated" class="mb-gutter-lg border-l-4 !border-l-light-primary grid grid-cols-1 lg:grid-cols-12 gap-gutter-md lg:items-center">
                 <div class="lg:col-span-8 flex flex-col gap-gutter-xs">
                     <div class="flex flex-wrap items-center gap-gutter-xs">
-                        <x-badge variant="category">{{ $featuredEvent['category'] }}</x-badge>
+                        <x-badge variant="category">{{ $featuredEvent->category }}</x-badge>
                         <x-badge :variant="$featuredStatus">{{ $featuredStatus === 'upcoming' ? 'Mendatang' : 'Telah Selesai' }}</x-badge>
                         <span class="font-label text-label-sm text-light-primary uppercase tracking-wider">Agenda Pilihan</span>
                     </div>
                     <h3 id="home-agenda-heading" class="font-headline text-headline-sm sm:text-headline-md text-light-on-surface">
-                        {{ $featuredEvent['title'] }}
+                        {{ $featuredEvent->title }}
                     </h3>
                     <p class="font-body text-body-md text-light-on-surface-variant">
-                        {{ \App\Support\PortalSampleData::formatDate($featuredEvent['event_date']) }} &bull;
-                        {{ \App\Support\PortalSampleData::formatTimeRange($featuredEvent) }} &bull;
-                        {{ $featuredEvent['location'] }}
+                        {{ $featuredEvent->formatted_date }} &bull;
+                        {{ $featuredEvent->formatted_time_range }} &bull;
+                        {{ $featuredEvent->location }}
                     </p>
                 </div>
                 <div class="lg:col-span-4 lg:justify-self-end">
-                    <x-button :href="route('portal.agenda.show', $featuredEvent['slug'])" variant="primary" icon="arrow_forward">
+                    <x-button :href="route('portal.agenda.show', $featuredEvent->slug)" variant="primary" icon="arrow_forward">
                         Lihat Detail Agenda
                     </x-button>
                 </div>

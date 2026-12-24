@@ -5,7 +5,7 @@
 
 @section('content')
 @php
-    $status = \App\Support\PortalSampleData::eventStatus($event);
+    $status = $event->display_status;
 @endphp
 
 <section class="py-section-sm sm:py-section bg-light-surface">
@@ -31,35 +31,35 @@
                     <span class="material-symbols-outlined text-title-lg text-light-primary shrink-0" aria-hidden="true">calendar_today</span>
                     <div>
                         <dt class="font-label text-label-md text-light-on-surface-variant">Tanggal</dt>
-                        <dd class="font-body text-body-lg text-light-on-surface tabular-nums">{{ \App\Support\PortalSampleData::formatDate($event['event_date']) }}</dd>
+                        <dd class="font-body text-body-lg text-light-on-surface tabular-nums">{{ $event->formatted_date }}</dd>
                     </div>
                 </div>
                 <div class="flex items-start gap-gutter-sm">
                     <span class="material-symbols-outlined text-title-lg text-light-primary shrink-0" aria-hidden="true">schedule</span>
                     <div>
                         <dt class="font-label text-label-md text-light-on-surface-variant">Waktu</dt>
-                        <dd class="font-body text-body-lg text-light-on-surface tabular-nums">{{ \App\Support\PortalSampleData::formatTimeRange($event) }}</dd>
+                        <dd class="font-body text-body-lg text-light-on-surface tabular-nums">{{ $event->formatted_time_range }}</dd>
                     </div>
                 </div>
                 <div class="flex items-start gap-gutter-sm">
                     <span class="material-symbols-outlined text-title-lg text-light-primary shrink-0" aria-hidden="true">location_on</span>
                     <div>
                         <dt class="font-label text-label-md text-light-on-surface-variant">Lokasi</dt>
-                        <dd class="font-body text-body-lg text-light-on-surface">{{ $event['location'] }}</dd>
+                        <dd class="font-body text-body-lg text-light-on-surface">{{ $event->location }}</dd>
                     </div>
                 </div>
                 <div class="flex items-start gap-gutter-sm">
                     <span class="material-symbols-outlined text-title-lg text-light-primary shrink-0" aria-hidden="true">person</span>
                     <div>
                         <dt class="font-label text-label-md text-light-on-surface-variant">Narasumber</dt>
-                        <dd class="font-body text-body-lg text-light-on-surface">{{ $event['speaker'] ?: 'Belum ditentukan' }}</dd>
+                        <dd class="font-body text-body-lg text-light-on-surface">{{ $event->speaker ?: 'Belum ditentukan' }}</dd>
                     </div>
                 </div>
             </dl>
 
             <div class="flex flex-col gap-gutter-xs">
                 <h2 class="font-headline text-headline-sm text-light-on-surface">Deskripsi Kegiatan</h2>
-                <p class="font-body text-body-lg text-light-on-surface-variant text-pretty">{{ $event['description'] }}</p>
+                <p class="font-body text-body-lg text-light-on-surface-variant text-pretty">{{ $event->description }}</p>
             </div>
 
             <div class="pt-gutter-sm border-t border-light-outline-variant flex flex-wrap items-center justify-between gap-gutter-sm">
@@ -74,7 +74,7 @@
             <div class="mt-section-sm">
                 <x-section-heading title="Agenda Lainnya" description="Agenda terbit lainnya pada data contoh simulasi." />
                 <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md">
-                    @foreach (array_slice($otherEvents, 0, 2) as $other)
+                    @foreach ($otherEvents as $other)
                         <x-event-card :event="$other" />
                     @endforeach
                 </div>

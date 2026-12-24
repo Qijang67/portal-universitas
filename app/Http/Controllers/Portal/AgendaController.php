@@ -3,6 +3,7 @@
 namespace App\Http\Controllers\Portal;
 
 use App\Http\Controllers\Controller;
+use App\Models\ReligiousEvent;
 use App\Support\PortalSampleData;
 use Illuminate\Contracts\View\View;
 
@@ -13,27 +14,24 @@ class AgendaController extends Controller
         return view('public.agenda.index', [
             'site' => PortalSampleData::siteInfo(),
             'activeNav' => 'agenda',
-            'events' => PortalSampleData::publishedReligiousEvents(),
-            'categories' => PortalSampleData::eventCategories(),
+            'events' => ReligiousEvent::publicListing(),
+            'categories' => ReligiousEvent::publicCategories(),
         ]);
     }
 
     public function show(string $slug): View
     {
-        $event = PortalSampleData::findPublishedEvent($slug);
-
-        if ($event === null) {
-            abort(404);
-        }
+        $event = ReligiousEvent::published()->where('slug', $slug)->firstOrFail();
 
         return view('public.agenda.show', [
             'site' => PortalSampleData::siteInfo(),
             'activeNav' => 'agenda',
             'event' => $event,
-            'otherEvents' => array_values(array_filter(
-                PortalSampleData::publishedReligiousEvents(),
-                fn (array $item): bool => $item['slug'] !== $slug
-            )),
+            'otherEvents' => ReligiousEvent::published()
+                ->where('slug', '!=', $slug)
+                ->orderBy('event_date')
+                ->take(2)
+                ->get(),
         ]);
     }
 }

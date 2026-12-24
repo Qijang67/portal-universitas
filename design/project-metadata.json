@@ -1,0 +1,109 @@
+{
+    "project":  {
+                    "name":  "Portal Universitas Islam Banjarmasin",
+                    "id":  "17515342878668037921",
+                    "resourceName":  "projects/17515342878668037921",
+                    "projectType":  "DESIGN_V2",
+                    "visibility":  "PRIVATE",
+                    "origin":  "WEB",
+                    "createTime":  "2026-12-24T11:09:30.060405Z",
+                    "updateTime":  "2026-12-24T11:45:57.121563Z"
+                },
+    "designSystem":  {
+                         "assetId":  "assets/canvas_node_node_1234019459490811829",
+                         "displayName":  "Universitas Islam Banjarmasin - Design System",
+                         "files":  [
+                                       "design-system/DESIGN.md",
+                                       "design-system/tokens.json",
+                                       "design-system/components/button.html",
+                                       "design-system/components/card.html",
+                                       "design-system/components/input-field.html",
+                                       "design-system/components/modal.html",
+                                       "design-system/components/table.html"
+                                   ]
+                     },
+    "screens":  [
+                    {
+                        "id":  "node_7465060809268778532",
+                        "title":  "Beranda (Desktop 1366px)",
+                        "deviceType":  "DESKTOP",
+                        "width":  1366,
+                        "height":  3503,
+                        "htmlPath":  "screens/beranda-desktop/index.html",
+                        "screenshotAvailableInStitch":  false,
+                        "note":  "Per-screen screenshot field was empty in Stitch API; embedded base64 JPEG images extracted to assets/extracted-images/."
+                    },
+                    {
+                        "id":  "node_16682622915525982990",
+                        "title":  "Beranda (Mobile 360px)",
+                        "deviceType":  "MOBILE",
+                        "width":  390,
+                        "height":  3235,
+                        "htmlPath":  "screens/beranda-mobile/index.html",
+                        "screenshotAvailableInStitch":  false,
+                        "note":  "Per-screen screenshot field was empty in Stitch API; viewport canvas width in Stitch is 390px."
+                    },
+                    {
+                        "id":  "node_7283123206565815025",
+                        "title":  "Agenda Kegiatan Keagamaan (Desktop)",
+                        "deviceType":  "DESKTOP",
+                        "width":  1366,
+                        "height":  1264,
+                        "htmlPath":  "screens/agenda-keagamaan-desktop/index.html",
+                        "screenshotAvailableInStitch":  false,
+                        "note":  "Per-screen screenshot field was empty in Stitch API; no embedded images inside HTML."
+                    }
+                ],
+    "assets":  {
+                   "projectThumbnail":  "assets/project-thumbnail.png",
+                   "projectThumbnailSize":  "2560x1600",
+                   "extractedImages":  [
+                                           {
+                                               "screen":  "beranda-desktop",
+                                               "index":  1,
+                                               "sha":  "2F27A48F62C6",
+                                               "bytes":  880341,
+                                               "savedAs":  "beranda-desktop-img-1.jpg",
+                                               "duplicateOf":  false,
+                                               "alt":  "Lingkungan halaman utama kampus Universitas Islam Banjarmasin yang tenang dan asri"
+                                           },
+                                           {
+                                               "screen":  "beranda-desktop",
+                                               "index":  2,
+                                               "sha":  "341567A886EA",
+                                               "bytes":  836855,
+                                               "savedAs":  "beranda-desktop-img-2.jpg",
+                                               "duplicateOf":  false,
+                                               "alt":  "Suasana seminar akademik di aula kampus"
+                                           },
+                                           {
+                                               "screen":  "beranda-desktop",
+                                               "index":  3,
+                                               "sha":  "81001A1CD5B6",
+                                               "bytes":  893126,
+                                               "savedAs":  "beranda-desktop-img-3.jpg",
+                                               "duplicateOf":  false,
+                                               "alt":  "Ruang baca perpustakaan pusat kampus"
+                                           },
+                                           {
+                                               "screen":  "beranda-mobile",
+                                               "index":  1,
+                                               "sha":  "2F27A48F62C6",
+                                               "bytes":  880341,
+                                               "savedAs":  "beranda-desktop-img-1.jpg",
+                                               "duplicateOf":  true,
+                                               "alt":  "Lingkungan kampus Universitas Islam Banjarmasin"
+                                           },
+                                           {
+                                               "screen":  "beranda-mobile",
+                                               "index":  2,
+                                               "sha":  "341567A886EA",
+                                               "bytes":  836855,
+                                               "savedAs":  "beranda-desktop-img-2.jpg",
+                                               "duplicateOf":  true,
+                                               "alt":  "Seminar pendidikan Islam"
+                                           }
+                                       ]
+               },
+    "exportedAt":  "2026-12-24T20:38:39.6607513+08:00"
+}

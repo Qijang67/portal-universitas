@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Komponen: Button — UIB Design System</title>
+</head>
+<body>
+  <!-- Sumber: Universitas Islam Banjarmasin - Design System (components/button.html) -->
+  <!-- VARIANT: Primary &amp; Secondary -->
+<div class="flex flex-wrap items-center gap-gutter-md">
+      <div class="flex flex-col items-start gap-gutter-xs">
+        <span class="font-label text-label-md text-light-on-surface-variant">Primary Default</span>
+        <!-- COMPONENT: button-primary -->
+        <button
+          data-component-id="button-primary"
+          data-component-type="button"
+          data-component-variant="primary"
+          type="button"
+          class="inline-flex items-center justify-center min-h-[44px] px-gutter-lg py-gutter-sm rounded bg-light-primary text-light-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary focus-visible:ring-offset-2 active:opacity-90"
+        >
+          <span data-design-text-token="label-lg">Lihat Agenda</span>
+        </button>
+      </div>
+
+      <div class="flex flex-col items-start gap-gutter-xs">
+        <span class="font-label text-label-md text-light-on-surface-variant">Primary Disabled</span>
+        <!-- COMPONENT: button-primary-disabled -->
+        <button
+          data-component-id="button-primary-disabled"
+          data-component-type="button"
+          data-component-variant="primary"
+          type="button"
+          disabled
+          class="inline-flex items-center justify-center min-h-[44px] px-gutter-lg py-gutter-sm rounded bg-light-surface-container-high text-light-on-surface-variant font-label text-label-lg cursor-not-allowed opacity-60"
+        >
+          <span data-design-text-token="label-lg">Simpan Agenda</span>
+        </button>
+      </div>
+
+      <div class="flex flex-col items-start gap-gutter-xs">
+        <span class="font-label text-label-md text-light-on-surface-variant">Secondary</span>
+        <!-- COMPONENT: button-secondary -->
+        <button
+          data-component-id="button-secondary"
+          data-component-type="button"
+          data-component-variant="secondary"
+          type="button"
+          class="inline-flex items-center justify-center min-h-[44px] px-gutter-lg py-gutter-sm rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-primary font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-secondary-container hover:text-light-on-secondary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary focus-visible:ring-offset-2"
+        >
+          <span data-design-text-token="label-lg">Profil Universitas</span>
+        </button>
+      </div>
+
+      <div class="flex flex-col items-start gap-gutter-xs">
+        <span class="font-label text-label-md text-light-on-surface-variant">Destructive</span>
+        <!-- COMPONENT: button-destructive -->
+        <button
+          data-component-id="button-destructive"
+          data-component-type="button"
+          data-component-variant="destructive"
+          type="button"
+          class="inline-flex items-center justify-center min-h-[44px] px-gutter-lg py-gutter-sm rounded bg-light-error text-light-on-error font-label text-label-lg transition-opacity duration-state-change ease-state-change hover:opacity-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-error focus-visible:ring-offset-2"
+        >
+          <span data-design-text-token="label-lg">Hapus Agenda</span>
+        </button>
+      </div>
+    </div>
+
+  <!-- VARIANT: Icon -->
+<div class="flex flex-wrap items-center gap-gutter-md">
+      <!-- COMPONENT: button-icon -->
+      <button
+        data-component-id="button-icon"
+        data-component-type="button"
+        data-component-variant="icon"
+        type="button"
+        aria-label="Tutup dialog"
+        class="inline-flex items-center justify-center w-[44px] h-[44px] rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface transition-colors duration-state-change ease-state-change hover:bg-light-surface-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary"
+      >
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">close</span>
+      </button>
+    </div>
+
+  <!-- VARIANT: With Icon -->
+<div class="flex flex-wrap items-center gap-gutter-md">
+      <!-- COMPONENT: button-with-icon -->
+      <button
+        data-component-id="button-with-icon"
+        data-component-type="button"
+        data-component-variant="with-icon"
+        type="button"
+        class="inline-flex items-center justify-center gap-gutter-sm min-h-[44px] px-gutter-lg py-gutter-sm rounded bg-light-primary text-light-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary focus-visible:ring-offset-2"
+      >
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">add</span>
+        <span data-design-text-token="label-lg">Tambah Agenda</span>
+      </button>
+    </div>
+
+</body>
+</html>

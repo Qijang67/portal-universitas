@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Komponen: Card — UIB Design System</title>
+</head>
+<body>
+  <!-- Sumber: Universitas Islam Banjarmasin - Design System (components/card.html) -->
+  <!-- VARIANT: Elevated (outlined Surface) -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg">
+      <!-- COMPONENT: card-elevated -->
+      <article
+        data-component-id="card-elevated"
+        data-component-type="card"
+        data-component-variant="elevated"
+        class="flex flex-col gap-gutter-md p-gutter-lg rounded-md bg-light-surface-container-lowest border border-light-outline-variant"
+      >
+        <header class="flex flex-col gap-gutter-xs">
+          <span class="inline-flex w-fit items-center px-gutter-sm py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-md" data-design-text-token="label-md">Kajian Rutin</span>
+          <h3 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Kajian Tafsir Tematik Sivitas Akademika</h3>
+          <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Jumat, 16 Januari 2026 • Masjid Kampus</p>
+        </header>
+        <div>
+          <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+            Kajian terbuka untuk mahasiswa, dosen, dan masyarakat umum membahas etika keilmuan dalam tradisi Islam.
+          </p>
+        </div>
+      </article>
+    </div>
+
+  <!-- VARIANT: Action -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg">
+      <!-- COMPONENT: card-action -->
+      <article
+        data-component-id="card-action"
+        data-component-type="card"
+        data-component-variant="action"
+        class="flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-md bg-light-surface-container-lowest border border-light-outline-variant"
+      >
+        <header class="flex flex-col gap-gutter-xs">
+          <span class="inline-flex w-fit items-center px-gutter-sm py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-md" data-design-text-token="label-md">Akademik</span>
+          <h3 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Kalender Akademik Semester Genap</h3>
+          <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Diterbitkan 20 Desember 2026</p>
+        </header>
+        <div>
+          <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+            Jadwal perkuliahan, masa bimbingan, dan agenda kegiatan keagamaan kampus semester mendatang telah tersedia.
+          </p>
+        </div>
+        <footer class="pt-gutter-sm border-t border-light-outline-variant">
+          <a href="#" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-primary hover:underline">
+            <span data-design-text-token="label-lg">Baca Pengumuman</span>
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+          </a>
+        </footer>
+      </article>
+    </div>
+
+  <!-- VARIANT: Interactive -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg">
+      <!-- COMPONENT: card-interactive -->
+      <a
+        href="#"
+        data-component-id="card-interactive"
+        data-component-type="card"
+        data-component-variant="interactive"
+        class="group flex flex-col gap-gutter-md p-gutter-lg rounded-md bg-light-surface-container-lowest border border-light-outline-variant transition-colors duration-state-change ease-state-change hover:border-light-primary hover:bg-light-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary"
+      >
+        <header class="flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-md text-light-primary" data-design-text-token="label-md">Contoh Program Studi</span>
+          <h3 class="font-headline text-title-lg text-light-on-surface group-hover:text-light-primary" data-design-text-token="title-lg">Pendidikan Agama Islam (S1)</h3>
+          <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Fakultas Tarbiyah — Data Contoh</p>
+        </header>
+        <div>
+          <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+            Menyiapkan pendidik profesional dengan landasan keilmuan Islam yang kokoh dan metode pembelajaran modern.
+          </p>
+        </div>
+      </a>
+
+      <!-- COMPONENT: card-interactive-2 -->
+      <div
+        role="button"
+        tabindex="0"
+        data-component-id="card-interactive-2"
+        data-component-type="card"
+        data-component-variant="interactive"
+        class="flex flex-col gap-gutter-sm p-gutter-lg rounded-md bg-light-surface-container-low border border-light-outline-variant transition-colors duration-state-change ease-state-change hover:border-light-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary cursor-pointer"
+      >
+        <header class="flex items-center justify-between gap-gutter-sm">
+          <h3 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Masjid Kampus Al-Hikmah</h3>
+          <span class="material-symbols-outlined text-light-primary text-title-lg" aria-hidden="true">mosque</span>
+        </header>
+        <div>
+          <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Pusat ibadah, kajian rutin, dan pembinaan karakter sivitas akademika.</p>
+        </div>
+      </div>
+    </div>
+
+</body>
+</html>

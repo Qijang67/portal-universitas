@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Komponen: Input Field — UIB Design System</title>
+</head>
+<body>
+  <!-- Sumber: Universitas Islam Banjarmasin - Design System (components/input-field.html) -->
+  <!-- VARIANT: Text -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg">
+      <!-- COMPONENT: input-field-text -->
+      <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs">
+        <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Judul Kegiatan</span>
+        <input type="text" placeholder="Contoh: Kajian Akhlak Mahasiswa Baru" aria-describedby="input-field-text-1-hint" class="w-full min-h-[44px] px-gutter-md py-gutter-sm rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-body text-body-md placeholder:text-light-on-surface-variant/70 focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+        <span id="input-field-text-1-hint" class="font-body text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Gunakan judul yang ringkas dan informatif.</span>
+      </label>
+
+      <!-- COMPONENT: input-field-error -->
+      <label data-component-id="input-field-error" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs">
+        <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Lokasi Kegiatan</span>
+        <input type="text" placeholder="Contoh: Masjid Kampus Lantai 1" aria-invalid="true" aria-describedby="input-field-error-msg" class="w-full min-h-[44px] px-gutter-md py-gutter-sm rounded border border-light-error bg-light-surface-container-lowest text-light-on-surface font-body text-body-md focus:border-light-error focus:ring-1 focus:ring-light-error">
+        <span id="input-field-error-msg" role="alert" class="font-label text-label-md text-light-error" data-design-text-token="label-md">Lokasi kegiatan wajib diisi sebelum dipublikasikan.</span>
+      </label>
+    </div>
+
+  <!-- VARIANT: With Icon -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg">
+      <!-- COMPONENT: input-field-icon -->
+      <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-gutter-xs">
+        <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Cari Agenda atau Kajian</span>
+        <div class="relative flex items-center">
+          <span class="material-symbols-outlined absolute left-gutter-md text-light-on-surface-variant text-title-md pointer-events-none" aria-hidden="true">search</span>
+          <input type="search" placeholder="Ketik judul kajian atau narasumber..." class="w-full min-h-[44px] pl-[42px] pr-gutter-md py-gutter-sm rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-body text-body-md placeholder:text-light-on-surface-variant/70 focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+        </div>
+        <span class="font-body text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Tekan Enter untuk menyaring daftar agenda.</span>
+      </label>
+    </div>
+
+</body>
+</html>

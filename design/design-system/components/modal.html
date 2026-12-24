@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Komponen: Modal — UIB Design System</title>
+</head>
+<body>
+  <!-- Sumber: Universitas Islam Banjarmasin - Design System (components/modal.html) -->
+  <!-- VARIANT: Alert (konfirmasi Hapus) -->
+<div class="p-gutter-lg rounded-md bg-light-surface-container-low border border-light-outline-variant">
+      <!-- COMPONENT: modal-alert -->
+      <div
+        role="alertdialog"
+        data-component-id="modal-alert"
+        data-component-type="modal"
+        data-component-variant="alert"
+        aria-labelledby="modal-alert-01-title"
+        aria-describedby="modal-alert-01-body"
+        class="max-w-md mx-auto p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant flex flex-col gap-gutter-md"
+      >
+        <header class="flex items-start gap-gutter-md">
+          <span class="material-symbols-outlined text-light-error text-headline-md shrink-0" aria-hidden="true">warning</span>
+          <div class="flex flex-col gap-gutter-xs">
+            <h2 id="modal-alert-01-title" class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Hapus Agenda Ini?</h2>
+            <p id="modal-alert-01-body" class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+              Agenda yang dihapus tidak dapat dipulihkan dari daftar publik maupun admin.
+            </p>
+          </div>
+        </header>
+
+        <footer class="flex items-center justify-end gap-gutter-sm pt-gutter-sm">
+          <button type="button" class="inline-flex items-center justify-center min-h-[44px] px-gutter-md py-gutter-sm rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-label text-label-lg hover:bg-light-surface-container">
+            <span data-design-text-token="label-lg">Batal</span>
+          </button>
+          <button type="button" class="inline-flex items-center justify-center min-h-[44px] px-gutter-md py-gutter-sm rounded bg-light-error text-light-on-error font-label text-label-lg hover:opacity-90">
+            <span data-design-text-token="label-lg">Ya, Hapus</span>
+          </button>
+        </footer>
+      </div>
+    </div>
+
+</body>
+</html>

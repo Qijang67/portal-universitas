@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Komponen: Table — UIB Design System</title>
+</head>
+<body>
+  <!-- Sumber: Universitas Islam Banjarmasin - Design System (components/table.html) -->
+  <!-- VARIANT: Standard -->
+<div class="w-full">
+      <!-- COMPONENT: table-standard -->
+      <div
+        data-component-id="table-standard"
+        data-component-type="table"
+        data-component-variant="standard"
+        class="overflow-x-auto rounded-md border border-light-outline-variant bg-light-surface-container-lowest"
+      >
+        <table class="w-full text-left border-collapse">
+          <thead class="bg-light-surface-container-low border-b border-light-outline-variant">
+            <tr>
+              <th scope="col" class="px-gutter-md py-gutter-sm font-label text-label-md text-light-on-surface-variant">
+                <span data-design-text-token="label-md">Judul Kegiatan</span>
+              </th>
+              <th scope="col" class="px-gutter-md py-gutter-sm font-label text-label-md text-light-on-surface-variant">
+                <span data-design-text-token="label-md">Tanggal</span>
+              </th>
+              <th scope="col" class="px-gutter-md py-gutter-sm font-label text-label-md text-light-on-surface-variant">
+                <span data-design-text-token="label-md">Lokasi</span>
+              </th>
+              <th scope="col" class="px-gutter-md py-gutter-sm font-label text-label-md text-light-on-surface-variant">
+                <span data-design-text-token="label-md">Status</span>
+              </th>
+              <th scope="col" class="px-gutter-md py-gutter-sm font-label text-label-md text-light-on-surface-variant text-right">
+                <span data-design-text-token="label-md">Tindakan</span>
+              </th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-light-outline-variant">
+            <tr class="hover:bg-light-surface-container-low transition-colors duration-state-change">
+              <td class="px-gutter-md py-gutter-md font-title text-title-md text-light-on-surface">
+                <span data-design-text-token="title-md">Kajian Tafsir Tematik Jumat</span>
+              </td>
+              <td class="px-gutter-md py-gutter-md font-body text-body-md text-light-on-surface-variant tabular-nums">
+                <span data-design-text-token="body-md">16 Jan 2026</span>
+              </td>
+              <td class="px-gutter-md py-gutter-md font-body text-body-md text-light-on-surface-variant">
+                <span data-design-text-token="body-md">Masjid Kampus</span>
+              </td>
+              <td class="px-gutter-md py-gutter-md">
+                <span class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-success-container text-on-success-container font-label text-label-md" data-design-text-token="label-md">Published</span>
+              </td>
+              <td class="px-gutter-md py-gutter-md text-right">
+                <div class="inline-flex items-center gap-gutter-sm">
+                  <button type="button" class="font-label text-label-md text-light-primary hover:underline">Ubah</button>
+                  <button type="button" class="font-label text-label-md text-light-error hover:underline">Hapus</button>
+                </div>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+</body>
+</html>

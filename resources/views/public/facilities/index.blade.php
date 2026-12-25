@@ -1,16 +1,15 @@
 @extends('layouts.public')
 
 @section('title', 'Fasilitas — '.$site['name'])
-@section('description', 'Daftar contoh fasilitas kampus pada simulasi portal (belum terverifikasi).')
+@section('description', 'Informasi fasilitas kampus Universitas Islam Banjarmasin.')
 
 @section('content')
 <section class="py-section-sm sm:py-section bg-light-surface">
     <div class="site-container">
         <div class="flex flex-col gap-gutter-sm mb-gutter-lg max-w-[760px]">
-            <x-badge variant="simulation" class="w-fit">Data Contoh Simulasi</x-badge>
             <h1 class="font-headline text-display-lg-mobile sm:text-display-lg text-light-on-surface">Fasilitas Kampus</h1>
             <p class="font-body text-body-lg text-light-on-surface-variant text-pretty">
-                Sarana dan prasarana berikut merupakan contoh data simulasi untuk menggambarkan layanan pendukung kegiatan akademik dan keagamaan.
+                Sarana dan prasarana pendukung kegiatan akademik dan keagamaan di lingkungan kampus.
             </p>
         </div>
 

@@ -6,7 +6,7 @@
 
 @php
     $name = $site['name'] ?? 'Universitas Islam Banjarmasin';
-    $tagline = $site['header_tagline'] ?? 'Simulasi Portal Akademik & Kegiatan Keagamaan';
+    $tagline = $site['header_tagline'] ?? 'Portal Akademik & Kegiatan Keagamaan';
 @endphp
 
 <header x-data="mobileMenu()" class="sticky top-0 z-30 bg-light-surface-container-lowest border-b border-light-outline-variant">

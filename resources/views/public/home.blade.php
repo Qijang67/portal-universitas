@@ -1,6 +1,6 @@
 @extends('layouts.public')
 
-@section('title', $site['name'].' — Beranda (Simulasi Portal)')
+@section('title', $site['name'].' — Beranda')
 @section('description', $site['description'])
 
 @section('content')
@@ -27,7 +27,6 @@
                     <span>Kenali Profil Kampus</span>
                 </a>
             </div>
-            <x-simulation-note compact class="!bg-light-on-primary/15 !text-light-on-primary !border-light-on-primary/30 mt-gutter-xs" />
         </div>
         <div class="lg:col-span-5">
             <img
@@ -101,11 +100,16 @@
             <blockquote class="font-headline text-headline-sm text-light-on-surface text-pretty">
                 “{{ $leader['quote'] }}”
             </blockquote>
-            <div class="flex flex-col gap-gutter-xs border-t border-light-outline-variant pt-gutter-sm">
-                <p class="font-title text-title-md text-light-on-surface">{{ $leader['name'] }}</p>
-                <p class="font-body text-body-md text-light-on-surface-variant">{{ $leader['role'] }}</p>
-            </div>
-            <x-simulation-note />
+            @if (! empty($leader['name']) || ! empty($leader['role']))
+                <div class="flex flex-col gap-gutter-xs border-t border-light-outline-variant pt-gutter-sm">
+                    @if (! empty($leader['name']))
+                        <p class="font-title text-title-md text-light-on-surface">{{ $leader['name'] }}</p>
+                    @endif
+                    @if (! empty($leader['role']))
+                        <p class="font-body text-body-md text-light-on-surface-variant">{{ $leader['role'] }}</p>
+                    @endif
+                </div>
+            @endif
         </x-card>
 
         <div class="lg:col-span-5 flex flex-col gap-gutter-md">
@@ -124,7 +128,6 @@
                         <li>{{ $mission }}</li>
                     @endforeach
                 </ul>
-                <x-simulation-note compact />
             </x-card>
             <x-button :href="route('portal.profile')" variant="secondary" icon="arrow_forward">
                 Selengkapnya tentang Profil
@@ -171,7 +174,6 @@
                         <x-announcement-card :item="$announcement" />
                     @endforeach
                 </div>
-                <x-simulation-note compact />
             </div>
         </div>
     </div>
@@ -182,9 +184,9 @@
     <div class="site-container grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg">
         <div class="lg:col-span-6 flex flex-col gap-gutter-md">
             <x-section-heading
-                eyebrow="Contoh Program Studi"
+                eyebrow="Program Studi"
                 title="Jalur Keilmuan"
-                description="Pilihan program studi pada data contoh simulasi."
+                description="Program studi yang diselenggarakan di lingkungan kampus."
             >
                 <x-slot:action>
                     <x-button :href="route('portal.programs.index')" variant="secondary" icon="arrow_forward">
@@ -205,7 +207,7 @@
 
         <div class="lg:col-span-6 flex flex-col gap-gutter-md">
             <x-section-heading
-                eyebrow="Contoh Fasilitas"
+                eyebrow="Fasilitas Kampus"
                 title="Sarana & Prasarana Kampus"
                 description="Gambaran fasilitas pendukung kegiatan belajar dan keagamaan."
             >
@@ -224,7 +226,6 @@
                     </x-card>
                 @endforeach
             </div>
-            <x-simulation-note />
         </div>
     </div>
 </section>

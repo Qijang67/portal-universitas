@@ -1,21 +1,20 @@
 @extends('layouts.public')
 
 @section('title', 'Agenda Kajian & Kegiatan Keagamaan — '.$site['name'])
-@section('description', 'Jadwal kajian dan kegiatan keagamaan yang dipublikasikan (data contoh simulasi).')
+@section('description', 'Jadwal kajian dan kegiatan keagamaan yang dipublikasikan oleh Universitas Islam Banjarmasin.')
 
 @section('content')
 <section x-data="agendaFilter()" class="py-section-sm sm:py-section bg-light-surface">
     <div class="site-container">
         <div class="flex flex-col gap-gutter-sm mb-gutter-lg">
             <div class="flex items-center gap-gutter-xs">
-                <x-badge variant="simulation">Data Contoh Simulasi</x-badge>
                 <x-badge variant="upcoming">Hanya Agenda Terbit</x-badge>
             </div>
             <h1 class="font-headline text-display-lg-mobile sm:text-display-lg text-light-on-surface text-balance">
                 Agenda Kajian &amp; Kegiatan Keagamaan
             </h1>
             <p class="font-body text-body-lg text-light-on-surface-variant text-pretty max-w-[720px]">
-                Temukan jadwal kajian tematik, halaqah, dan kegiatan keagamaan yang terbuka untuk sivitas akademika dan masyarakat. Seluruh entri berikut adalah data contoh simulasi.
+                Temukan jadwal kajian tematik, halaqah, dan kegiatan keagamaan yang terbuka untuk sivitas akademika dan masyarakat.
             </p>
         </div>
 

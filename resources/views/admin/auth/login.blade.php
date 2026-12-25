@@ -16,7 +16,6 @@
             <p class="font-body text-body-md text-light-on-surface-variant">
                 Kelola agenda kajian dan kegiatan keagamaan {{ $site['name'] }}.
             </p>
-            <x-simulation-note compact />
         </div>
 
         @if ($errors->any())

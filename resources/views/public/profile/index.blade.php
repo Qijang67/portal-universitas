@@ -1,13 +1,12 @@
 @extends('layouts.public')
 
 @section('title', 'Profil &amp; Sambutan Pimpinan — '.$site['name'])
-@section('description', 'Profil singkat, sambutan pimpinan, visi dan misi (data contoh simulasi).')
+@section('description', 'Profil singkat, sambutan pimpinan, visi, dan misi Universitas Islam Banjarmasin.')
 
 @section('content')
 <section class="py-section-sm sm:py-section bg-light-surface">
     <div class="site-container flex flex-col gap-gutter-lg">
         <div class="flex flex-col gap-gutter-sm max-w-[760px]">
-            <x-badge variant="simulation" class="w-fit">Data Contoh Simulasi</x-badge>
             <h1 class="font-headline text-display-lg-mobile sm:text-display-lg text-light-on-surface">Profil Universitas</h1>
             <p class="font-body text-body-lg text-light-on-surface-variant text-pretty">{{ $site['description'] }}</p>
         </div>
@@ -21,11 +20,17 @@
                 <blockquote class="font-headline text-headline-sm text-light-on-surface text-pretty">
                     “{{ $leader['quote'] }}”
                 </blockquote>
-                <div class="flex flex-col gap-gutter-xs border-t border-light-outline-variant pt-gutter-sm">
-                    <p class="font-title text-title-md text-light-on-surface">{{ $leader['name'] }}</p>
-                    <p class="font-body text-body-md text-light-on-surface-variant">{{ $leader['role'] }}</p>
-                </div>
-                <x-simulation-note />
+                @if (! empty($leader['name']) || ! empty($leader['role']))
+                    <div class="flex flex-col gap-gutter-xs border-t border-light-outline-variant pt-gutter-sm">
+                        @if (! empty($leader['name']))
+                            <p class="font-title text-title-md text-light-on-surface">{{ $leader['name'] }}</p>
+                        @endif
+                        @if (! empty($leader['role']))
+                            <p class="font-body text-body-md text-light-on-surface-variant">{{ $leader['role'] }}</p>
+                        @endif
+                    </div>
+                @endif
+    
             </x-card>
 
             <div class="lg:col-span-5 flex flex-col gap-gutter-md">
@@ -42,7 +47,7 @@
                         @endforeach
                     </ol>
                 </x-card>
-                <x-simulation-note compact />
+
             </div>
         </div>
     </div>

@@ -13,7 +13,6 @@
 
     <div class="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-gutter-md">
         <div class="flex flex-col gap-gutter-xs">
-            <x-badge variant="simulation">Data Contoh Simulasi</x-badge>
             <h1 class="font-headline text-display-lg-mobile sm:text-display-lg text-light-on-surface">Kelola Agenda Kajian</h1>
             <p class="font-body text-body-lg text-light-on-surface-variant max-w-[720px]">
                 Tambah, ubah, hapus, dan atur status publikasi agenda keagamaan. Hanya agenda berstatus <strong>published</strong> yang tampil di halaman publik.

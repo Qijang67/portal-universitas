@@ -17,12 +17,11 @@ class PortalSampleData
     {
         return [
             'name' => 'Universitas Islam Banjarmasin',
-            'header_tagline' => 'Simulasi Portal Akademik & Kegiatan Keagamaan',
-            'simulation_label' => 'Data Contoh Simulasi',
-            'description' => 'Proyek simulasi portal institusi perguruan tinggi berbasis keagamaan. Seluruh nama pimpinan, kontak, program studi, dan fasilitas merupakan data contoh placeholder.',
-            'address' => 'Jl. [Alamat Kampus Placeholder], Banjarmasin, Kalimantan Selatan',
-            'email' => 'info@uib-simulasi.ac.id',
-            'phone' => '(0511) 000-0000',
+            'header_tagline' => 'Portal Akademik & Kegiatan Keagamaan',
+            'description' => 'Portal informasi Universitas Islam Banjarmasin yang menyajikan profil, berita kampus, pengumuman, program studi, fasilitas, serta agenda kajian dan kegiatan keagamaan.',
+            'address' => '',
+            'email' => '',
+            'phone' => '',
             'hero_title' => 'Membangun Keilmuan, Akhlak, dan Pengabdian',
             'hero_description' => 'Temukan profil institusi, program studi, berita kampus, pengumuman akademik, serta jadwal kajian dan kegiatan keagamaan bagi mahasiswa, dosen, dan masyarakat umum.',
         ];
@@ -48,7 +47,7 @@ class PortalSampleData
                 'title' => 'Kajian Tafsir Tematik: Etika Keilmuan dalam Islam',
                 'category' => 'Kajian Rutin',
                 'description' => 'Kajian tafsir tematik yang membahas adab dalam menuntut ilmu, tanggung jawab akademik, dan integritas keilmuan dalam kehidupan kampus. Terbuka bagi mahasiswa, dosen, dan masyarakat umum.',
-                'speaker' => 'Ust. [Nama Narasumber Placeholder]',
+                'speaker' => null,
                 'event_date' => '2027-01-15',
                 'start_time' => '08:30',
                 'end_time' => '10:00',
@@ -60,7 +59,7 @@ class PortalSampleData
                 'title' => "Halaqah Tahsin & Tilawah Al-Qur'an Terpadu",
                 'category' => 'Bina Mahasiswa',
                 'description' => 'Pembinaan bacaan Al-Qur’an dan penguatan tajwid secara bertahap dalam kelompok kecil, dipandu oleh tim pembina keagamaan kampus.',
-                'speaker' => 'Tim Pembina Keagamaan Kampus (Placeholder)',
+                'speaker' => 'Tim Pembina Keagamaan Kampus',
                 'event_date' => '2027-01-20',
                 'start_time' => '16:00',
                 'end_time' => '17:30',
@@ -84,7 +83,7 @@ class PortalSampleData
                 'title' => 'Doa Bersama & Refleksi Akhir Tahun Akademik',
                 'category' => 'Peringatan Hari Besar',
                 'description' => 'Refleksi bersama atas perjalanan tahun akademik serta doa penutup yang diikuti sivitas akademika dan undangan masyarakat.',
-                'speaker' => 'Dr. [Nama Penceramah Placeholder]',
+                'speaker' => null,
                 'event_date' => '2025-12-22',
                 'start_time' => '09:00',
                 'end_time' => '11:30',
@@ -93,10 +92,10 @@ class PortalSampleData
             ],
             [
                 'slug' => 'rapat-persiapan-kajian-ramadan-draft',
-                'title' => 'Rapat Persiapan Kajian Ramadan (Draft)',
+                'title' => 'Rapat Persiapan Kajian Ramadan',
                 'category' => 'Kajian Rutin',
-                'description' => 'Data draft untuk pengujian hak akses: tidak boleh ditampilkan pada halaman publik maupun detail agenda publik.',
-                'speaker' => 'Panitia Kajian (Placeholder)',
+                'description' => 'Agenda internal persiapan kegiatan kajian Ramadan.',
+                'speaker' => null,
                 'event_date' => '2027-02-10',
                 'start_time' => '10:00',
                 'end_time' => '11:00',
@@ -190,11 +189,11 @@ class PortalSampleData
                 'category' => 'Akademik',
                 'date' => '2026-12-19',
                 'image' => '/images/news-seminar.jpg',
-                'image_alt' => 'Suasana seminar akademik di aula kampus (gambar ilustrasi simulasi)',
+                'image_alt' => 'Suasana seminar akademik di aula kampus',
                 'excerpt' => 'Forum diskusi dosen dan peneliti membahas penguatan kurikulum berbasis karakter.',
                 'body' => [
                     'Simposium Nasional Pendidikan Islam Berkelanjutan menjadi ruang pertukaran gagasan bagi dosen, peneliti, dan praktisi pendidikan. Kegiatan ini membahas penguatan kurikulum yang memadukan keilmuan, karakter, dan pengabdian masyarakat.',
-                    'Para peserta menyepakati perlunya kolaborasi riset terapan yang menjawab tantangan pendidikan di tingkat lokal maupun nasional. Seluruh informasi dalam artikel ini merupakan data contoh simulasi.',
+                    'Para peserta menyepakati perlunya kolaborasi riset terapan yang menjawab tantangan pendidikan di tingkat lokal maupun nasional.',
                 ],
             ],
             [
@@ -203,11 +202,11 @@ class PortalSampleData
                 'category' => 'Fasilitas',
                 'date' => '2026-12-14',
                 'image' => '/images/news-library.jpg',
-                'image_alt' => 'Ruang baca perpustakaan pusat kampus (gambar ilustrasi simulasi)',
+                'image_alt' => 'Ruang baca perpustakaan pusat kampus',
                 'excerpt' => 'Penambahan koleksi referensi keislaman dan ruang baca tenang untuk mahasiswa.',
                 'body' => [
                     'Perpustakaan Pusat menambah koleksi referensi keislaman, kitab klasik, serta jurnal ilmiah untuk mendukung kegiatan belajar dan riset mahasiswa.',
-                    'Penataan ruang baca juga disesuaikan agar tercipta suasana belajar yang tenang dan nyaman. Seluruh informasi dalam artikel ini merupakan data contoh simulasi.',
+                    'Penataan ruang baca juga disesuaikan agar tercipta suasana belajar yang tenang dan nyaman.',
                 ],
             ],
             [
@@ -216,11 +215,11 @@ class PortalSampleData
                 'category' => 'Keagamaan',
                 'date' => '2026-12-08',
                 'image' => '/images/campus-hero.jpg',
-                'image_alt' => 'Lingkungan halaman utama kampus (gambar ilustrasi simulasi)',
+                'image_alt' => 'Lingkungan halaman utama kampus',
                 'excerpt' => 'Jadwal kajian tematik disusun ulang agar mudah diakses mahasiswa dan masyarakat sekitar.',
                 'body' => [
                     'Pengelolaan jadwal kajian dan kegiatan keagamaan kampus disusun secara lebih tertib melalui pembaruan agenda publik yang dapat diakses tanpa login.',
-                    'Kegiatan ini menjadi bagian dari upaya menghadirkan informasi keagamaan yang jelas bagi sivitas akademika dan masyarakat. Seluruh informasi dalam artikel ini merupakan data contoh simulasi.',
+                    'Kegiatan ini menjadi bagian dari upaya menghadirkan informasi keagamaan yang jelas bagi sivitas akademika dan masyarakat.',
                 ],
             ],
         ];
@@ -267,8 +266,8 @@ class PortalSampleData
     public static function leaderWelcome(): array
     {
         return [
-            'name' => 'Prof. Dr. [Nama Pimpinan Placeholder]',
-            'role' => 'Rektor Universitas Islam Banjarmasin (Data Placeholder)',
+            'name' => '',
+            'role' => '',
             'quote' => 'Universitas Islam Banjarmasin hadir sebagai ruang tumbuhnya tradisi intelektual yang kokoh sekaligus pembinaan akhlak mulia bagi generasi penerus bangsa.',
         ];
     }
@@ -289,17 +288,17 @@ class PortalSampleData
     {
         return [
             [
-                'level' => 'Contoh Program Studi • S1',
+                'level' => 'Program Sarjana (S1)',
                 'name' => 'Pendidikan Agama Islam',
                 'summary' => 'Menyiapkan tenaga pendidik yang menguasai pedagogi modern dan nilai-nilai keislaman.',
             ],
             [
-                'level' => 'Contoh Program Studi • S1',
+                'level' => 'Program Sarjana (S1)',
                 'name' => 'Ekonomi Syariah',
                 'summary' => 'Mempelajari tata kelola ekonomi dan keuangan syariah yang etis dan adaptif.',
             ],
             [
-                'level' => 'Contoh Program Studi • S1',
+                'level' => 'Program Sarjana (S1)',
                 'name' => 'Komunikasi & Penyiaran Islam',
                 'summary' => 'Mengembangkan keterampilan komunikasi publik dan dakwah di era media digital.',
             ],

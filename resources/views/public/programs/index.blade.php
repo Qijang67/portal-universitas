@@ -1,16 +1,15 @@
 @extends('layouts.public')
 
 @section('title', 'Program Studi — '.$site['name'])
-@section('description', 'Daftar contoh program studi pada simulasi portal (belum terverifikasi).')
+@section('description', 'Informasi program studi Universitas Islam Banjarmasin.')
 
 @section('content')
 <section class="py-section-sm sm:py-section bg-light-surface">
     <div class="site-container">
         <div class="flex flex-col gap-gutter-sm mb-gutter-lg max-w-[760px]">
-            <x-badge variant="simulation" class="w-fit">Data Contoh Simulasi</x-badge>
             <h1 class="font-headline text-display-lg-mobile sm:text-display-lg text-light-on-surface">Program Studi</h1>
             <p class="font-body text-body-lg text-light-on-surface-variant text-pretty">
-                Daftar program studi berikut merupakan contoh untuk keperluan simulasi portal dan belum merupakan data resmi institusi.
+                Informasi program studi yang tersedia di Universitas Islam Banjarmasin.
             </p>
         </div>
 

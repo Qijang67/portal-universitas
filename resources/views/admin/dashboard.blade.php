@@ -6,7 +6,6 @@
 @section('content')
 <div class="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-gutter-md">
     <div class="flex flex-col gap-gutter-xs">
-        <x-badge variant="simulation">Data Contoh Simulasi</x-badge>
         <h1 class="font-headline text-display-lg-mobile sm:text-display-lg text-light-on-surface">Dashboard Agenda Kajian</h1>
         <p class="font-body text-body-lg text-light-on-surface-variant max-w-[720px]">
             Ringkasan data <code class="font-mono text-light-primary">religious_events</code> dan akses cepat pengelolaan agenda keagamaan.

@@ -1,13 +1,12 @@
 @extends('layouts.public')
 
 @section('title', 'Berita Kampus — '.$site['name'])
-@section('description', 'Berita aktivitas akademik, fasilitas, dan keagamaan kampus (data contoh simulasi).')
+@section('description', 'Berita aktivitas akademik, fasilitas, dan keagamaan kampus.')
 
 @section('content')
 <section class="py-section-sm sm:py-section bg-light-surface">
     <div class="site-container">
         <div class="flex flex-col gap-gutter-sm mb-gutter-lg">
-            <x-badge variant="simulation" class="w-fit">Data Contoh Simulasi</x-badge>
             <h1 class="font-headline text-display-lg-mobile sm:text-display-lg text-light-on-surface">Berita Kampus</h1>
             <p class="font-body text-body-lg text-light-on-surface-variant text-pretty max-w-[720px]">
                 Informasi kegiatan akademik, pembaruan fasilitas, dan penguatan kehidupan keagamaan di lingkungan kampus.

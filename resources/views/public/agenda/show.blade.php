@@ -19,7 +19,6 @@
             <div class="flex flex-wrap items-center gap-gutter-xs">
                 <x-badge variant="category">{{ $event['category'] }}</x-badge>
                 <x-badge :variant="$status">{{ $status === 'upcoming' ? 'Mendatang' : 'Telah Selesai' }}</x-badge>
-                <x-badge variant="simulation">Data Contoh Simulasi</x-badge>
             </div>
 
             <h1 class="font-headline text-headline-lg-mobile sm:text-display-lg text-light-on-surface text-balance">
@@ -63,7 +62,6 @@
             </div>
 
             <div class="pt-gutter-sm border-t border-light-outline-variant flex flex-wrap items-center justify-between gap-gutter-sm">
-                <p class="font-body text-body-md text-light-on-surface-variant">Informasi agenda ini merupakan data contoh simulasi.</p>
                 <x-button :href="route('portal.agenda.index')" variant="secondary" icon="event">
                     Lihat Agenda Lain
                 </x-button>
@@ -72,7 +70,7 @@
 
         @if (! empty($otherEvents))
             <div class="mt-section-sm">
-                <x-section-heading title="Agenda Lainnya" description="Agenda terbit lainnya pada data contoh simulasi." />
+                <x-section-heading title="Agenda Lainnya" description="Agenda terbit lainnya yang dapat diikuti." />
                 <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md">
                     @foreach ($otherEvents as $other)
                         <x-event-card :event="$other" />

@@ -33,7 +33,6 @@
             <div class="site-container flex flex-col sm:flex-row sm:items-center sm:justify-between gap-gutter-sm">
                 <div class="flex flex-col gap-gutter-xs">
                     <span class="font-headline text-label-lg text-light-on-surface">{{ $site['name'] ?? 'Universitas Islam Banjarmasin' }} — Area Admin</span>
-                    <x-simulation-note compact />
                 </div>
                 <a href="{{ route('portal.home') }}" class="inline-flex items-center gap-gutter-xs min-h-[44px] font-label text-label-md text-light-primary hover:underline focus-ring rounded">
                     <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_back</span>

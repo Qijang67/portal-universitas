@@ -15,7 +15,6 @@
             <div class="flex flex-wrap items-center gap-gutter-xs">
                 <x-badge variant="category">{{ $item['category'] }}</x-badge>
                 <span class="font-label text-label-md text-light-on-surface-variant tabular-nums">{{ \App\Support\PortalSampleData::formatDate($item['date']) }}</span>
-                <x-badge variant="simulation">Data Contoh Simulasi</x-badge>
             </div>
 
             <h1 class="font-headline text-headline-lg-mobile sm:text-display-lg text-light-on-surface text-balance">
@@ -35,7 +34,7 @@
             </div>
 
             <div class="pt-gutter-sm border-t border-light-outline-variant flex flex-wrap items-center justify-between gap-gutter-sm">
-                <x-simulation-note compact />
+
                 <x-button :href="route('portal.news.index')" variant="secondary" icon="arrow_back">
                     Semua Berita
                 </x-button>

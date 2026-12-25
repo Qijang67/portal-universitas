@@ -138,7 +138,7 @@
     <div class="site-container">
         <x-section-heading
             eyebrow="Informasi Kampus"
-            title="Berita Terbaru &amp; Pengumuman"
+            title="Berita Terbaru & Pengumuman"
             description="Ikuti perkembangan kegiatan akademik, kemahasiswaan, dan informasi penting di lingkungan kampus."
         >
             <x-slot:action>
@@ -206,7 +206,7 @@
         <div class="lg:col-span-6 flex flex-col gap-gutter-md">
             <x-section-heading
                 eyebrow="Contoh Fasilitas"
-                title="Sarana &amp; Prasarana Kampus"
+                title="Sarana & Prasarana Kampus"
                 description="Gambaran fasilitas pendukung kegiatan belajar dan keagamaan."
             >
                 <x-slot:action>
